@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="846" height="384" viewBox="0 0 846 384" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif"><title>Skills. Languages: Rust, Python, TypeScript, Go, SQL, OCaml, Swift. AI and agents: MCP, A2A, ACP, LLM agents, Agent evals, RAG, pgvector, Anthropic API, OpenAI API. Frontend and mobile: React Native, Expo, React, Next.js, TanStack Query, Tamagui, Tauri. Backend and APIs: Tokio, Axum, FastAPI, GraphQL, gRPC, WebSocket, PyO3, WebAssembly. Data: PostgreSQL, Delta Lake, DataFusion, Arrow, Parquet, Kafka, Redis, Raft. Infrastructure and observability: Docker, Kubernetes, Helm, GitHub Actions, Cloudflare Workers, AWS, Google Cloud, OpenTelemetry, Grafana. Testing and verification: pytest, Playwright, proptest, Simulation testing, TLA+, Kani.</title><style>.c{fill:#151b23;stroke:#2a313c}.p{fill:#242b35}.t{fill:#e6edf3}.m{fill:#9198a1}.a{fill:#EC690D}.h{fill:#EC690D;fill-opacity:.16;stroke:#EC690D;stroke-opacity:.65}.ht{fill:#fff}@media (prefers-color-scheme:light){.c{fill:#f6f8fa;stroke:#d1d9e0}.p{fill:#eaeef2}.t{fill:#1f2328}.m{fill:#59636e}.a{fill:#D95F0A}.h{fill-opacity:.12;stroke:#D95F0A;stroke-opacity:.7}.ht{fill:#1f2328}}</style>
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="384" viewBox="0 0 846 384" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif"><title>Skills. Languages: Rust, Python, TypeScript, Go, SQL, OCaml, Swift. AI and agents: MCP, A2A, ACP, LLM agents, Agent evals, Mechanism design, RAG, pgvector, Anthropic API, OpenAI API. Frontend and mobile: React Native, Expo, React, Next.js, TanStack Query, Tamagui, Tauri. Backend and APIs: Tokio, Axum, FastAPI, GraphQL, gRPC, WebSocket, PyO3, WebAssembly. Data: PostgreSQL, Delta Lake, DataFusion, Arrow, Parquet, Kafka, Redis, Raft. Infrastructure and observability: Docker, Kubernetes, Helm, GitHub Actions, Cloudflare Workers, AWS, Google Cloud, OpenTelemetry, Grafana. Testing and verification: pytest, Playwright, proptest, Simulation testing, TLA+, Kani.</title><style>.c{fill:#f6f8fa;stroke:#d1d9e0}.p{fill:#eaeef2}.t{fill:#1f2328}.m{fill:#59636e}.a{fill:#D95F0A}.h{fill:#D95F0A;fill-opacity:.12;stroke:#D95F0A;stroke-opacity:.7}.ht{fill:#1f2328}</style>
 <rect class="c" x="0.5" y="0.5" width="273" height="109" rx="10"/>
 <rect class="a" x="16" y="18.5" width="6" height="6" rx="1.5"/>
 <text class="m" x="29" y="25.3" font-size="10.5" font-weight="600" letter-spacing="0.9" textLength="73.0">LANGUAGES</text>
@@ -29,14 +29,16 @@
 <text class="t" x="461" y="56.4" font-size="12.5" font-weight="500" textLength="70">LLM agents</text>
 <rect class="p" x="546.5" y="40.5" width="87" height="23" rx="6"/>
 <text class="t" x="555" y="56.4" font-size="12.5" font-weight="500" textLength="70">Agent evals</text>
-<rect class="p" x="302.5" y="70.5" width="43" height="23" rx="6"/>
-<text class="t" x="311" y="86.4" font-size="12.5" font-weight="500" textLength="26">RAG</text>
-<rect class="p" x="352.5" y="70.5" width="71" height="23" rx="6"/>
-<text class="t" x="361" y="86.4" font-size="12.5" font-weight="500" textLength="54">pgvector</text>
-<rect class="p" x="430.5" y="70.5" width="100" height="23" rx="6"/>
-<text class="t" x="439" y="86.4" font-size="12.5" font-weight="500" textLength="83">Anthropic API</text>
-<rect class="p" x="537.5" y="70.5" width="85" height="23" rx="6"/>
-<text class="t" x="546" y="86.4" font-size="12.5" font-weight="500" textLength="68">OpenAI API</text>
+<rect class="p" x="302.5" y="70.5" width="129" height="23" rx="6"/>
+<text class="t" x="311" y="86.4" font-size="12.5" font-weight="500" textLength="112">Mechanism design</text>
+<rect class="p" x="438.5" y="70.5" width="43" height="23" rx="6"/>
+<text class="t" x="447" y="86.4" font-size="12.5" font-weight="500" textLength="26">RAG</text>
+<rect class="p" x="488.5" y="70.5" width="71" height="23" rx="6"/>
+<text class="t" x="497" y="86.4" font-size="12.5" font-weight="500" textLength="54">pgvector</text>
+<rect class="p" x="566.5" y="70.5" width="100" height="23" rx="6"/>
+<text class="t" x="575" y="86.4" font-size="12.5" font-weight="500" textLength="83">Anthropic API</text>
+<rect class="p" x="673.5" y="70.5" width="85" height="23" rx="6"/>
+<text class="t" x="682" y="86.4" font-size="12.5" font-weight="500" textLength="68">OpenAI API</text>
 <rect class="c" x="0.5" y="122.5" width="273" height="139" rx="10"/>
 <rect class="a" x="16" y="140.5" width="6" height="6" rx="1.5"/>
 <text class="m" x="29" y="147.3" font-size="10.5" font-weight="600" letter-spacing="0.9" textLength="144.1">FRONTEND AND MOBILE</text>
