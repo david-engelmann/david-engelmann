@@ -37,6 +37,9 @@ At [Dusk](https://dusk.fm) I lead work on the data and agent&nbsp;platform.
 **[telorama](https://github.com/david-engelmann/telorama)** draws OpenTelemetry traces, profiles, and agent sessions as diagrams, from a scene spec an agent can write. A deterministic Rust renderer checks the spec and produces the same SVG or HTML byte for byte, as a CLI and as an MCP&nbsp;server.<br>
 `cargo install telorama`
 
+**[paperproof](https://github.com/david-engelmann/paperproof)** verifies AI agent work reports deterministically against an offline evidence bundle with zero runtime dependencies and zero report execution. Marked claims, empirically calibrated extraction across 3,389 claims, `in-toto` DSSE attestations, stdio MCP, and a zero-server [WASM Verdict Studio](https://david-engelmann.github.io/paperproof/playground/).<br>
+`cargo install paperproof` · [Handbook](https://david-engelmann.github.io/paperproof/)
+
 **[atproto](https://github.com/david-engelmann/atproto)** is a typed OCaml client for the AT&nbsp;Protocol, the open protocol behind Bluesky. It resolves identities, reads and writes repositories, follows the firehose, and handles&nbsp;OAuth.<br>
 `opam install atproto`
 
