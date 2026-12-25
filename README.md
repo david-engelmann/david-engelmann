@@ -19,62 +19,194 @@ At [Dusk](https://dusk.fm) I lead work on the data and agent&nbsp;platform.
 
 </div>
 
-### Featured work
+### What I build
 
 <p align="center">
-<a href="https://maidan.world"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/maidan-swarm-dark.webp" /><img src="./assets/maidan-swarm-light.webp" alt="A recording of maidan, the shared workspace for agent swarms. The board sits above three terminals for the agents Claude Code, Codex and Cursor. A task is filed, Claude Code claims it and hands it to review, Codex reads a decision model's advice and sends it back, and after the tests run Codex approves and the task closes" width="836" /></picture></a>
+<a href="https://maidan.world"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/maidan-dark.webp" /><img src="./assets/maidan-light.webp" alt="maidan. A shared workspace where people and AI agents work as one team. Agents pick up tasks, do the work, and review each other before anything ships. The recording shows Claude Code, Codex, and Cursor taking one task from open to approved" width="836" /></picture></a><br>
+<a href="https://maidan.world">maidan.world</a> &nbsp;·&nbsp; <a href="https://try.maidan.world">Live demo</a> &nbsp;·&nbsp; <a href="https://docs.maidan.world">Docs</a> &nbsp;·&nbsp; <a href="https://github.com/david-engelmann/maidan">GitHub</a>
 </p>
-
-**[maidan](https://github.com/david-engelmann/maidan)** is the shared workspace for agent swarms, shown here with Claude&nbsp;Code, Codex, and Cursor taking one task through review. A Rust server that speaks MCP and A2A, a React console, a Helm chart, and SDKs in four languages. Hosted at [maidan.world](https://maidan.world), with a [live demo](https://try.maidan.world) and&nbsp;[docs](https://docs.maidan.world).
 
 <p align="center">
-<a href="https://david-engelmann.github.io/durer/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tile-durer-dark.webp" /><img src="./assets/tile-durer-light.webp" alt="durer, post-training. Qwen3-1.7B went from 10.8% to 52.4% on 500 unseen test items in one training round, with 208 learned and none lost" width="422" /></picture></a><a href="https://david-engelmann.github.io/drypoint/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tile-drypoint-dark.webp" /><img src="./assets/tile-drypoint-light.webp" alt="drypoint, formal proofs. Five independent Lean kernels must agree before a proof about a model update is signed. 84 theorems" width="422" /></picture></a><br>
-<a href="https://peiratrial.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tile-peira-dark.webp" /><img src="./assets/tile-peira-light.webp" alt="peira, AI safety. 43 ranked runs on 4,701 paired cases each, and an attack flips between 8.1% and 33.8% of the right answers" width="422" /></picture></a><a href="https://david-engelmann.github.io/trammel/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tile-trammel-dark.webp" /><img src="./assets/tile-trammel-light.webp" alt="trammel, structured decoding. Generated SQL cannot name a wrong column, with 152,064 tokens checked against live bindings in 8 microseconds" width="422" /></picture></a><br>
-<a href="https://github.com/david-engelmann/zerobus-local"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tile-lakehouse-dark.webp" /><img src="./assets/tile-lakehouse-light.webp" alt="Five Rust tools for testing Databricks pipelines with no cloud. lakewatch-local for detection, pipesql-rs for queries, icegauge for catalogs, opensharing-rs for sharing, zerobus-local for ingest" width="422" /></picture></a><a href="https://david-engelmann.github.io/panegrid/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tile-panegrid-dark.webp" /><img src="./assets/tile-panegrid-light.webp" alt="panegrid, GPU graphics. 10 million rows reduced in 2.4 milliseconds, and a single tick in 16,384 is still on screen" width="422" /></picture></a><br>
-<a href="https://david-engelmann.github.io/cambist/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tile-cambist-dark.webp" /><img src="./assets/tile-cambist-light.webp" alt="cambist, agent economics. Auctions, prices, and credit for agent fleets, eleven mechanisms in Rust, Python, and WebAssembly" width="422" /></picture></a><a href="https://david-engelmann.github.io/telorama/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tile-telorama-dark.webp" /><img src="./assets/tile-telorama-light.webp" alt="telorama, observability. Every agent session as a readable diagram, drawn from OpenTelemetry, the same SVG byte for byte" width="422" /></picture></a>
+<a href="https://github.com/david-engelmann/peira"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-peira-dark.webp" /><img src="./assets/card-peira-light.webp" alt="peira, AI safety benchmark. Asks 53 AI models the same questions with and without an attack, and counts how often a right answer flips." width="422" /></picture></a><a href="https://github.com/david-engelmann/durer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-durer-dark.webp" /><img src="./assets/card-durer-light.webp" alt="durer, Model training. Trains small open models to get much better at one task. An update is kept only if it wins a fair test and carries a proof." width="422" /></picture></a><br>
+<a href="https://github.com/david-engelmann/telorama"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-telorama-dark.webp" /><img src="./assets/card-telorama-light.webp" alt="telorama, Observability. Turns traces and AI agent sessions into diagrams that show what ran, how long it took, what it cost, and where it failed." width="422" /></picture></a><a href="https://github.com/david-engelmann/backsplice"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-backsplice-dark.webp" /><img src="./assets/card-backsplice-light.webp" alt="backsplice, Debugger. Finds where a bad value came from by walking back from the wrong result through Python, Rust, and C." width="422" /></picture></a><br>
+<a href="https://github.com/david-engelmann/drypoint"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-drypoint-dark.webp" /><img src="./assets/card-drypoint-light.webp" alt="drypoint, Formal proofs. Machine-checked proofs that a model update is safe. Five proof checkers must agree before it signs." width="422" /></picture></a><a href="https://github.com/david-engelmann/paperproof"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-paperproof-dark.webp" /><img src="./assets/card-paperproof-light.webp" alt="paperproof, Agent verification. Checks an AI agent’s report against the files, test runs, and commits it cites, and fails any claim that does not hold up." width="422" /></picture></a><br>
+<a href="https://github.com/david-engelmann/trammel"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-trammel-dark.webp" /><img src="./assets/card-trammel-light.webp" alt="trammel, Structured output. Stops an LLM from writing invalid SQL, code, or tool calls by blocking every wrong token while it is still writing." width="422" /></picture></a><a href="https://github.com/david-engelmann/panegrid"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-panegrid-dark.webp" /><img src="./assets/card-panegrid-light.webp" alt="panegrid, GPU charts. Draws charts of millions of rows on the GPU without losing a single spike, and gives AI agents the same view in 4 KB." width="422" /></picture></a><br>
+<a href="https://github.com/david-engelmann/zerobus-local"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-zerobus-local-dark.webp" /><img src="./assets/card-zerobus-local-light.webp" alt="zerobus-local, Data engineering. A local stand-in for Databricks ingest, so you can test a data pipeline on your laptop with no cloud." width="422" /></picture></a><a href="https://github.com/david-engelmann/icegauge"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-icegauge-dark.webp" /><img src="./assets/card-icegauge-light.webp" alt="icegauge, Apache Iceberg. Runs four query engines against your Iceberg catalog and shows exactly what works, what breaks, and what changed." width="422" /></picture></a><br>
+<a href="https://github.com/david-engelmann/cambist"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-cambist-dark.webp" /><img src="./assets/card-cambist-light.webp" alt="cambist, Agent economics. Eleven economic tools for running many AI agents. Auctions assign the work and prices stop overload." width="422" /></picture></a><a href="https://github.com/david-engelmann/chronicle-impact"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-chronicle-impact-dark.webp" /><img src="./assets/card-chronicle-impact-light.webp" alt="chronicle-impact, Market simulation. Simulates a stock exchange order by order to show how a large trade moves the price." width="422" /></picture></a><br>
+<a href="https://github.com/david-engelmann/schlieren"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-schlieren-dark.webp" /><img src="./assets/card-schlieren-light.webp" alt="schlieren, Model interpretability. Shows what fine-tuning really changed inside a model, layer by layer, and flags too much drift." width="422" /></picture></a><a href="https://github.com/david-engelmann/simraft-kv"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-simraft-kv-dark.webp" /><img src="./assets/card-simraft-kv-light.webp" alt="simraft-kv, Distributed systems. A replicated key-value store that survives crashes. Any failure found in testing can be replayed from a single seed." width="422" /></picture></a>
 </p>
 
-### What I work on
 
-[Dusk](https://dusk.fm) is the AI live entertainment director, a platform for booking, managing, and promoting live entertainment. Before Dusk, I worked on conversational AI and NLP at [Satisfi&nbsp;Labs](https://satisfilabs.com). My open source is all below, 97 projects by area, and more than 45 of them install from crates.io, PyPI, or&nbsp;opam.
+### More projects
 
-**AI agents.** Reliable agent loops on top of LLMs. Tool design, MCP servers, retrieval, evaluation, and the rest of the work that sits between a demo and something you'd actually&nbsp;ship.<br>
-[`maidan`](https://github.com/david-engelmann/maidan) is the workspace, [`switchyard`](https://github.com/david-engelmann/switchyard) gives each agent its own worktree, [`dibs`](https://github.com/david-engelmann/dibs) leases tasks, and [`wayside`](https://github.com/david-engelmann/wayside) saves&nbsp;sessions.
+97 open source projects in all. More than 45 install from crates.io, PyPI, or&nbsp;opam.
 
-**Automated code systems.** Hardened sandboxes for coding agents to run in. Allowlisted egress, policy-brokered container access, supervisor SDKs, and reference solver / verifier / refiner&nbsp;loops.<br>
-[`ironpost`](https://github.com/david-engelmann/ironpost) filters tool calls, [`mayflybox`](https://github.com/david-engelmann/mayflybox) runs commands offline, [`nightlatch`](https://github.com/david-engelmann/nightlatch) holds the secrets, and [`arvin`](https://github.com/david-engelmann/arvin) cuts off stalled&nbsp;runs.
+<p align="center">
+<a href="#every-project-with-links"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dir-agent-coordination-dark.webp" /><img src="./assets/dir-agent-coordination-light.webp" alt="Agent safety and coordination. switchyard a separate workspace for every agent, dibs agents claim tasks so work never overlaps, wayside save, resume, or fork an agent session, ironpost firewall for what an agent can run, mayflybox run a command in a sealed throwaway box, nightlatch keeps real secrets away from agents, arvin cuts off a run that stops making progress" width="422" /></picture></a><a href="#every-project-with-links"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dir-running-agents-dark.webp" /><img src="./assets/dir-running-agents-light.webp" alt="Running a fleet of agents. thirdshift works a task backlog overnight, westering finds where an agent got stuck, cavalry logs the times a person had to step in, cuesheet lists what an agent could do next, odradek hunts forgotten jobs on a cluster, badbatch traces everything a bad run touched, forkdrift spots two specs that no longer match" width="422" /></picture></a><br>
+<a href="#every-project-with-links"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dir-agent-markets-dark.webp" /><img src="./assets/dir-agent-markets-light.webp" alt="Agent markets. vickrey auctions that pick the best bid, pigou prices that prevent overload, walras fair budgets across teams, harsanyi credit for who really helped, deror fair turns on shared locks, scalepan benchmarks for the whole suite" width="422" /></picture></a><a href="#every-project-with-links"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dir-agent-decisions-dark.webp" /><img src="./assets/dir-agent-decisions-light.webp" alt="Agent decisions. chow when to trust and when to check, wald stop a test early and safely, weitzman which tool to try first, kantor fit the best context in the budget, brierbook combine many AI judges into one score, kamenica shorten logs and keep the meaning" width="422" /></picture></a><br>
+<a href="#every-project-with-links"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dir-testing-ci-dark.webp" /><img src="./assets/dir-testing-ci-light.webp" alt="Testing and CI. canaryfield plants real bugs to see what catches them, ostensible finds tests that can never fail, stillgate finds required checks that never run, blindgate shows which files a check really read, finaltree ties a result to the exact code tested, catchledger what each check catches and costs, tameshi decides which checks to keep, greenharvest safely removes tests you do not need, hookdoctor finds agent hooks that do nothing" width="422" /></picture></a><a href="#every-project-with-links"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dir-learning-run-dark.webp" /><img src="./assets/dir-learning-run-light.webp" alt="Learning from every run. impatient-programming the playbook for working this way, flighttape records a full agent session, retroforge writes the fix as a pull request, unheard which rules agents really follow, bluepencil edits the rules nobody follows, touchstone tests each setup change, secondtake compares runs before and after, tetlock scores an agent’s predictions, muda what rework cost, and why" width="422" /></picture></a><br>
+<a href="#every-project-with-links"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dir-evaluating-models-dark.webp" /><img src="./assets/dir-evaluating-models-light.webp" alt="Evaluating models. wyrd-ai how few bad samples poison a model, deadheat races two models on the same task, grandjury tallies answers from many models, paceghost compares a run with past runs, myriad maps a branching investigation, stickler reviews code against your rules" width="422" /></picture></a><a href="#every-project-with-links"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dir-knowledge-memory-dark.webp" /><img src="./assets/dir-knowledge-memory-light.webp" alt="Knowledge and memory. onrecord agent memory where every fact is sourced, leafpile agent memory in plain files you own, perishables finds documents that went out of date, anchorwatch queues stale documents for repair, almanac-ai catches agent catalogs that drift, earful counts the themes in user feedback" width="422" /></picture></a><br>
+<a href="#every-project-with-links"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dir-data-storage-dark.webp" /><img src="./assets/dir-data-storage-light.webp" alt="Data and storage. opensharing-rs share Delta tables without a JVM, pipesql-rs compiler for pipe-style SQL, lakewatch-local test security rules offline, chronicle-lob exchange order book with crash recovery, verirun run jobs with results you can verify" width="422" /></picture></a><a href="#every-project-with-links"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dir-libraries-libraries-dark.webp" /><img src="./assets/dir-libraries-libraries-light.webp" alt="Libraries. atproto OCaml client for Bluesky’s protocol, placekit Google Places for Python, on a Rust core, youtube_stats YouTube statistics, Rust and Python, soundcloud_stats SoundCloud statistics, Rust and Python, meta_stats Meta statistics, Rust and Python" width="422" /></picture></a><br>
+<a href="#every-project-with-links"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dir-models-proofs-dark.webp" /><img src="./assets/dir-models-proofs-light.webp" alt="Models and proofs. hardground training tasks a model cannot cheat, trialproof ranks how well open models learn, proofmark GPU code that is proved correct, specbreak pays an AI to break your spec" width="422" /></picture></a><a href="#every-project-with-links"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dir-developer-tools-dark.webp" /><img src="./assets/dir-developer-tools-light.webp" alt="Developer tools. recognitio one review packet per pull request, glasspane a real debugger for AI agents, warp-taper records proof for Warp changes, helmor-taper records proof for Helmor changes" width="422" /></picture></a><br>
+<a href="#every-project-with-links"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dir-smaller-tools-dark.webp" /><img src="./assets/dir-smaller-tools-light.webp" alt="Smaller tools. logsmith writes changelogs from commits, homebrew-tap brew install for seven of the tools, libsql-client-ocaml OCaml client for libSQL, DoccanoClient.jl Julia client for Doccano" width="422" /></picture></a><a href="#every-project-with-links"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dir-my-setup-dark.webp" /><img src="./assets/dir-my-setup-light.webp" alt="My setup. nvim editor, wezterm terminal, aerospace window manager, sketchybar menu bar" width="422" /></picture></a>
+</p>
 
-**Developer tooling.** Bridges between agents and the rest of an engineer's stack. Debuggers over DAP/MCP, terminal automation, PR evidence pipelines, multi-agent&nbsp;workbenches.<br>
-[`recognitio`](https://github.com/david-engelmann/recognitio) builds the review packet for a pull request, [`glasspane`](https://github.com/david-engelmann/glasspane) gives agents a real debugger, [`backsplice`](https://github.com/david-engelmann/backsplice) walks a bad value back to the write that caused it, while [`warp-taper`](https://github.com/david-engelmann/warp-taper) and [`helmor-taper`](https://github.com/david-engelmann/helmor-taper) record proof for upstream&nbsp;PRs.
+<details id="every-project-with-links">
+<summary><b>Every project with links</b></summary>
+<br>
 
-**Models and training.** [`durer`](https://github.com/david-engelmann/durer) trains small open models and promotes only proven gains, [`hardground`](https://github.com/david-engelmann/hardground) builds the tasks, [`schlieren`](https://github.com/david-engelmann/schlieren) shows what changed in the weights, [`trialproof`](https://github.com/david-engelmann/trialproof) ranks how trainable models are, and [`trammel`](https://github.com/david-engelmann/trammel) constrains&nbsp;decoding.
+**Featured**
 
-**Formal proofs.** [`drypoint`](https://github.com/david-engelmann/drypoint) checks proofs about model updates, [`proofmark`](https://github.com/david-engelmann/proofmark) searches for GPU kernels it can prove correct, [`specbreak`](https://github.com/david-engelmann/specbreak) pays a rival model to break your spec, and [`paperproof`](https://github.com/david-engelmann/paperproof) checks an agent's report against its&nbsp;evidence.
+- [`maidan`](https://github.com/david-engelmann/maidan) A shared workspace where people and AI agents work as one team. [Live demo](https://try.maidan.world)
+- [`peira`](https://github.com/david-engelmann/peira) Asks 53 AI models the same questions with and without an attack, and counts how often a right answer flips. [Live site](https://peiratrial.dev)
+- [`durer`](https://github.com/david-engelmann/durer) Trains small open models to get much better at one task. An update is kept only if it wins a fair test and carries a proof. [Live site](https://david-engelmann.github.io/durer/)
+- [`telorama`](https://github.com/david-engelmann/telorama) Turns traces and AI agent sessions into diagrams that show what ran, how long it took, what it cost, and where it failed. [Live site](https://david-engelmann.github.io/telorama/)
+- [`backsplice`](https://github.com/david-engelmann/backsplice) Finds where a bad value came from by walking back from the wrong result through Python, Rust, and C. [Live site](https://david-engelmann.github.io/backsplice/)
+- [`drypoint`](https://github.com/david-engelmann/drypoint) Machine-checked proofs that a model update is safe. Five proof checkers must agree before it signs. [Live site](https://david-engelmann.github.io/drypoint/)
+- [`paperproof`](https://github.com/david-engelmann/paperproof) Checks an AI agent’s report against the files, test runs, and commits it cites, and fails any claim that does not hold up. [Live site](https://david-engelmann.github.io/paperproof/playground/)
+- [`trammel`](https://github.com/david-engelmann/trammel) Stops an LLM from writing invalid SQL, code, or tool calls by blocking every wrong token while it is still writing. [Live site](https://david-engelmann.github.io/trammel/)
+- [`panegrid`](https://github.com/david-engelmann/panegrid) Draws charts of millions of rows on the GPU without losing a single spike, and gives AI agents the same view in 4 KB. [Live site](https://david-engelmann.github.io/panegrid/)
+- [`zerobus-local`](https://github.com/david-engelmann/zerobus-local) A local stand-in for Databricks ingest, so you can test a data pipeline on your laptop with no cloud. [Live site](https://david-engelmann.github.io/zerobus-local/)
+- [`icegauge`](https://github.com/david-engelmann/icegauge) Runs four query engines against your Iceberg catalog and shows exactly what works, what breaks, and what changed. [Live site](https://david-engelmann.github.io/icegauge/)
+- [`cambist`](https://github.com/david-engelmann/cambist) Eleven economic tools for running many AI agents. Auctions assign the work and prices stop overload. [Live site](https://david-engelmann.github.io/cambist/)
+- [`chronicle-impact`](https://github.com/david-engelmann/chronicle-impact) Simulates a stock exchange order by order to show how a large trade moves the price. [Live site](https://david-engelmann.github.io/chronicle-impact/)
+- [`schlieren`](https://github.com/david-engelmann/schlieren) Shows what fine-tuning really changed inside a model, layer by layer, and flags too much drift. [Live site](https://david-engelmann.github.io/schlieren/)
+- [`simraft-kv`](https://github.com/david-engelmann/simraft-kv) A replicated key-value store that survives crashes. Any failure found in testing can be replayed from a single seed. [Live site](https://david-engelmann.github.io/simraft-kv/)
 
-**Evaluation and safety.** [`peira`](https://github.com/david-engelmann/peira) measures how often an attack flips a decision, [`wyrd-ai`](https://github.com/david-engelmann/wyrd-ai) counts the poisoned samples it takes to warp a model, [`deadheat`](https://github.com/david-engelmann/deadheat) races two models on one task, [`grandjury`](https://github.com/david-engelmann/grandjury) tallies many answers, [`paceghost`](https://github.com/david-engelmann/paceghost) paces runs against past ones, [`myriad`](https://github.com/david-engelmann/myriad) maps branching investigations, and [`stickler`](https://github.com/david-engelmann/stickler) checks diffs against named&nbsp;rules.
+**Agent safety and coordination**
 
-**Lakehouse.** [`zerobus-local`](https://github.com/david-engelmann/zerobus-local) runs Databricks ingest on a laptop, [`opensharing-rs`](https://github.com/david-engelmann/opensharing-rs) serves and reads shared tables, [`pipesql-rs`](https://github.com/david-engelmann/pipesql-rs) compiles pipe SQL, [`icegauge`](https://github.com/david-engelmann/icegauge) tests Iceberg catalogs across four engines, and [`lakewatch-local`](https://github.com/david-engelmann/lakewatch-local) runs detection rules&nbsp;offline.
+Reliable agent loops on top of LLMs. Tool design, MCP servers, retrieval, evaluation, and the rest of the work that sits between a demo and something you'd actually&nbsp;ship. Hardened sandboxes for coding agents to run in. Allowlisted egress, policy-brokered container access, supervisor SDKs, and reference solver / verifier / refiner&nbsp;loops.
 
-**Data and distributed systems.** [`simraft-kv`](https://github.com/david-engelmann/simraft-kv) is a Raft key-value store tested by simulation, [`chronicle-lob`](https://github.com/david-engelmann/chronicle-lob) a limit order book with a write-ahead log, [`chronicle-impact`](https://github.com/david-engelmann/chronicle-impact) a market simulator on top of it, and [`verirun`](https://github.com/david-engelmann/verirun) a task runner whose results anyone can&nbsp;verify.
+- [`switchyard`](https://github.com/david-engelmann/switchyard) a separate workspace for every agent
+- [`dibs`](https://github.com/david-engelmann/dibs) agents claim tasks so work never overlaps
+- [`wayside`](https://github.com/david-engelmann/wayside) save, resume, or fork an agent session
+- [`ironpost`](https://github.com/david-engelmann/ironpost) firewall for what an agent can run
+- [`mayflybox`](https://github.com/david-engelmann/mayflybox) run a command in a sealed throwaway box
+- [`nightlatch`](https://github.com/david-engelmann/nightlatch) keeps real secrets away from agents
+- [`arvin`](https://github.com/david-engelmann/arvin) cuts off a run that stops making progress
 
-**Agent economics.** [`cambist`](https://github.com/david-engelmann/cambist) is the suite in one package. [`vickrey`](https://github.com/david-engelmann/vickrey) runs auctions, [`pigou`](https://github.com/david-engelmann/pigou) prices congestion, [`walras`](https://github.com/david-engelmann/walras) splits budgets, [`harsanyi`](https://github.com/david-engelmann/harsanyi) assigns credit, [`wald`](https://github.com/david-engelmann/wald) stops evals early, [`chow`](https://github.com/david-engelmann/chow) picks what to verify, [`weitzman`](https://github.com/david-engelmann/weitzman) orders tool calls, [`kantor`](https://github.com/david-engelmann/kantor) packs context, [`brierbook`](https://github.com/david-engelmann/brierbook) pools judges, [`kamenica`](https://github.com/david-engelmann/kamenica) compresses telemetry, [`deror`](https://github.com/david-engelmann/deror) schedules locks, and [`scalepan`](https://github.com/david-engelmann/scalepan) benchmarks&nbsp;it.
+**Running a fleet of agents**
 
-**Product engineering.** The apps on top. React&nbsp;Native and Expo for iOS and Android, React and Next.js on the web, and GraphQL&nbsp;APIs&nbsp;in&nbsp;between.<br>
-[`maidan/web/console`](https://github.com/david-engelmann/maidan/tree/dev/web/console) and [`peira/site/board`](https://github.com/david-engelmann/peira/tree/main/site/board) are live, [`panegrid`](https://github.com/david-engelmann/panegrid) draws on the GPU, and [`telorama`](https://github.com/david-engelmann/telorama) diagrams&nbsp;telemetry.
+- [`thirdshift`](https://github.com/david-engelmann/thirdshift) works a task backlog overnight
+- [`westering`](https://github.com/david-engelmann/westering) finds where an agent got stuck
+- [`cavalry`](https://github.com/david-engelmann/cavalry) logs the times a person had to step in
+- [`cuesheet`](https://github.com/david-engelmann/cuesheet) lists what an agent could do next
+- [`odradek`](https://github.com/david-engelmann/odradek) hunts forgotten jobs on a cluster
+- [`badbatch`](https://github.com/david-engelmann/badbatch) traces everything a bad run touched
+- [`forkdrift`](https://github.com/david-engelmann/forkdrift) spots two specs that no longer match
 
-**Testing and CI.** [`canaryfield`](https://github.com/david-engelmann/canaryfield) plants real defects, [`ostensible`](https://github.com/david-engelmann/ostensible) finds tests no bug can fail, [`stillgate`](https://github.com/david-engelmann/stillgate) finds required checks that never run, [`blindgate`](https://github.com/david-engelmann/blindgate) traces what a check really read, [`finaltree`](https://github.com/david-engelmann/finaltree) pins the exact tree it ran on, [`catchledger`](https://github.com/david-engelmann/catchledger) records what each check catches and costs, [`tameshi`](https://github.com/david-engelmann/tameshi) rules on which to keep, [`greenharvest`](https://github.com/david-engelmann/greenharvest) trims the suite, and [`hookdoctor`](https://github.com/david-engelmann/hookdoctor) audits agent&nbsp;hooks.
+**Agent markets**
 
-**Fleet operations.** [`thirdshift`](https://github.com/david-engelmann/thirdshift) works a backlog overnight and leaves a morning brief, [`westering`](https://github.com/david-engelmann/westering) finds where a run got stuck, [`cavalry`](https://github.com/david-engelmann/cavalry) records the rescues only a person could make, [`cuesheet`](https://github.com/david-engelmann/cuesheet) lists an agent's next actions, [`odradek`](https://github.com/david-engelmann/odradek) hunts idle cluster workloads, [`badbatch`](https://github.com/david-engelmann/badbatch) recalls what a bad run touched, and [`forkdrift`](https://github.com/david-engelmann/forkdrift) catches interfaces that&nbsp;diverge.
+- [`vickrey`](https://github.com/david-engelmann/vickrey) auctions that pick the best bid
+- [`pigou`](https://github.com/david-engelmann/pigou) prices that prevent overload
+- [`walras`](https://github.com/david-engelmann/walras) fair budgets across teams
+- [`harsanyi`](https://github.com/david-engelmann/harsanyi) credit for who really helped
+- [`deror`](https://github.com/david-engelmann/deror) fair turns on shared locks
+- [`scalepan`](https://github.com/david-engelmann/scalepan) benchmarks for the whole suite
 
-**Retrospectives.** [`impatient-programming`](https://github.com/david-engelmann/impatient-programming) is the playbook, [`flighttape`](https://github.com/david-engelmann/flighttape) records each session, [`retroforge`](https://github.com/david-engelmann/retroforge) turns a retrospective into a pull request, [`unheard`](https://github.com/david-engelmann/unheard) scores which rules agents follow, [`bluepencil`](https://github.com/david-engelmann/bluepencil) edits the rules, [`touchstone`](https://github.com/david-engelmann/touchstone) runs changes as experiments, [`secondtake`](https://github.com/david-engelmann/secondtake) watches for regressions, [`tetlock`](https://github.com/david-engelmann/tetlock) grades predictions, and [`muda`](https://github.com/david-engelmann/muda) bills rework to its&nbsp;cause.
+**Agent decisions**
 
-**Knowledge and memory.** [`onrecord`](https://github.com/david-engelmann/onrecord) stores memories as claims with evidence, [`leafpile`](https://github.com/david-engelmann/leafpile) keeps them in files you own, [`perishables`](https://github.com/david-engelmann/perishables) finds what went stale, [`anchorwatch`](https://github.com/david-engelmann/anchorwatch) queues repairs, [`almanac-ai`](https://github.com/david-engelmann/almanac-ai) catches catalog drift, and [`earful`](https://github.com/david-engelmann/earful) sorts&nbsp;feedback.
+- [`chow`](https://github.com/david-engelmann/chow) when to trust and when to check
+- [`wald`](https://github.com/david-engelmann/wald) stop a test early and safely
+- [`weitzman`](https://github.com/david-engelmann/weitzman) which tool to try first
+- [`kantor`](https://github.com/david-engelmann/kantor) fit the best context in the budget
+- [`brierbook`](https://github.com/david-engelmann/brierbook) combine many AI judges into one score
+- [`kamenica`](https://github.com/david-engelmann/kamenica) shorten logs and keep the meaning
 
-**Libraries.** [`atproto`](https://github.com/david-engelmann/atproto) is a typed OCaml client for the AT&nbsp;Protocol, the open protocol behind Bluesky, with OAuth and the firehose built in. [`placekit`](https://github.com/david-engelmann/placekit) is a typed Python client for the Google Places&nbsp;API on a Rust core, with sync and async clients. [`youtube_stats`](https://github.com/beatgig/youtube_stats), [`soundcloud_stats`](https://github.com/beatgig/soundcloud_stats), and [`meta_stats`](https://github.com/beatgig/meta_stats) are Rust with Python&nbsp;bindings.
+**Testing and CI**
 
-**Upstream.** 25 merged pull requests in [`warp`](https://github.com/warpdotdev/warp/pulls?q=is%3Apr+is%3Amerged+author%3Adavid-engelmann), [`doccano-client`](https://github.com/doccano/doccano-client/pulls?q=is%3Apr+is%3Amerged+author%3Adavid-engelmann), [`opam-repository`](https://github.com/ocaml/opam-repository/pulls?q=is%3Apr+is%3Amerged+author%3Adavid-engelmann), [`helmor`](https://github.com/dohooo/helmor/pulls?q=is%3Apr+is%3Amerged+author%3Adavid-engelmann), [`turbodbc`](https://github.com/blue-yonder/turbodbc/pulls?q=is%3Apr+is%3Amerged+author%3Adavid-engelmann), and others.
+- [`canaryfield`](https://github.com/david-engelmann/canaryfield) plants real bugs to see what catches them
+- [`ostensible`](https://github.com/david-engelmann/ostensible) finds tests that can never fail
+- [`stillgate`](https://github.com/david-engelmann/stillgate) finds required checks that never run
+- [`blindgate`](https://github.com/david-engelmann/blindgate) shows which files a check really read
+- [`finaltree`](https://github.com/david-engelmann/finaltree) ties a result to the exact code tested
+- [`catchledger`](https://github.com/david-engelmann/catchledger) what each check catches and costs
+- [`tameshi`](https://github.com/david-engelmann/tameshi) decides which checks to keep
+- [`greenharvest`](https://github.com/david-engelmann/greenharvest) safely removes tests you do not need
+- [`hookdoctor`](https://github.com/david-engelmann/hookdoctor) finds agent hooks that do nothing
 
-**Smaller things.** [`logsmith`](https://github.com/david-engelmann/logsmith) writes changelogs, [`libsql-client-ocaml`](https://github.com/david-engelmann/libsql-client-ocaml) and [`DoccanoClient.jl`](https://github.com/david-engelmann/DoccanoClient.jl) are clients in OCaml and Julia, and [`nvim`](https://github.com/david-engelmann/nvim), [`wezterm`](https://github.com/david-engelmann/wezterm), [`aerospace`](https://github.com/david-engelmann/aerospace), and [`sketchybar`](https://github.com/david-engelmann/sketchybar) are my setup. [`homebrew-tap`](https://github.com/david-engelmann/homebrew-tap) installs seven of the&nbsp;tools.
+**Learning from every run**
+
+- [`impatient-programming`](https://github.com/david-engelmann/impatient-programming) the playbook for working this way
+- [`flighttape`](https://github.com/david-engelmann/flighttape) records a full agent session
+- [`retroforge`](https://github.com/david-engelmann/retroforge) writes the fix as a pull request
+- [`unheard`](https://github.com/david-engelmann/unheard) which rules agents really follow
+- [`bluepencil`](https://github.com/david-engelmann/bluepencil) edits the rules nobody follows
+- [`touchstone`](https://github.com/david-engelmann/touchstone) tests each setup change
+- [`secondtake`](https://github.com/david-engelmann/secondtake) compares runs before and after
+- [`tetlock`](https://github.com/david-engelmann/tetlock) scores an agent’s predictions
+- [`muda`](https://github.com/david-engelmann/muda) what rework cost, and why
+
+**Evaluating models**
+
+- [`wyrd-ai`](https://github.com/david-engelmann/wyrd-ai) how few bad samples poison a model
+- [`deadheat`](https://github.com/david-engelmann/deadheat) races two models on the same task
+- [`grandjury`](https://github.com/david-engelmann/grandjury) tallies answers from many models
+- [`paceghost`](https://github.com/david-engelmann/paceghost) compares a run with past runs
+- [`myriad`](https://github.com/david-engelmann/myriad) maps a branching investigation
+- [`stickler`](https://github.com/david-engelmann/stickler) reviews code against your rules
+
+**Knowledge and memory**
+
+- [`onrecord`](https://github.com/david-engelmann/onrecord) agent memory where every fact is sourced
+- [`leafpile`](https://github.com/david-engelmann/leafpile) agent memory in plain files you own
+- [`perishables`](https://github.com/david-engelmann/perishables) finds documents that went out of date
+- [`anchorwatch`](https://github.com/david-engelmann/anchorwatch) queues stale documents for repair
+- [`almanac-ai`](https://github.com/david-engelmann/almanac-ai) catches agent catalogs that drift
+- [`earful`](https://github.com/david-engelmann/earful) counts the themes in user feedback
+
+**Data and storage**
+
+- [`opensharing-rs`](https://github.com/david-engelmann/opensharing-rs) share Delta tables without a JVM
+- [`pipesql-rs`](https://github.com/david-engelmann/pipesql-rs) compiler for pipe-style SQL
+- [`lakewatch-local`](https://github.com/david-engelmann/lakewatch-local) test security rules offline
+- [`chronicle-lob`](https://github.com/david-engelmann/chronicle-lob) exchange order book with crash recovery
+- [`verirun`](https://github.com/david-engelmann/verirun) run jobs with results you can verify
+
+**Libraries**
+
+- [`atproto`](https://github.com/david-engelmann/atproto) OCaml client for Bluesky’s protocol
+- [`placekit`](https://github.com/david-engelmann/placekit) Google Places for Python, on a Rust core
+- [`youtube_stats`](https://github.com/beatgig/youtube_stats) YouTube statistics, Rust and Python
+- [`soundcloud_stats`](https://github.com/beatgig/soundcloud_stats) SoundCloud statistics, Rust and Python
+- [`meta_stats`](https://github.com/beatgig/meta_stats) Meta statistics, Rust and Python
+
+**Models and proofs**
+
+- [`hardground`](https://github.com/david-engelmann/hardground) training tasks a model cannot cheat
+- [`trialproof`](https://github.com/david-engelmann/trialproof) ranks how well open models learn
+- [`proofmark`](https://github.com/david-engelmann/proofmark) GPU code that is proved correct
+- [`specbreak`](https://github.com/david-engelmann/specbreak) pays an AI to break your spec
+
+**Developer tools**
+
+Bridges between agents and the rest of an engineer's stack. Debuggers over DAP/MCP, terminal automation, PR evidence pipelines, multi-agent&nbsp;workbenches.
+
+- [`recognitio`](https://github.com/david-engelmann/recognitio) one review packet per pull request
+- [`glasspane`](https://github.com/david-engelmann/glasspane) a real debugger for AI agents
+- [`warp-taper`](https://github.com/david-engelmann/warp-taper) records proof for Warp changes
+- [`helmor-taper`](https://github.com/david-engelmann/helmor-taper) records proof for Helmor changes
+
+**Smaller tools**
+
+- [`logsmith`](https://github.com/david-engelmann/logsmith) writes changelogs from commits
+- [`homebrew-tap`](https://github.com/david-engelmann/homebrew-tap) brew install for seven of the tools
+- [`libsql-client-ocaml`](https://github.com/david-engelmann/libsql-client-ocaml) OCaml client for libSQL
+- [`DoccanoClient.jl`](https://github.com/david-engelmann/DoccanoClient.jl) Julia client for Doccano
+
+**My setup**
+
+- [`nvim`](https://github.com/david-engelmann/nvim) editor
+- [`wezterm`](https://github.com/david-engelmann/wezterm) terminal
+- [`aerospace`](https://github.com/david-engelmann/aerospace) window manager
+- [`sketchybar`](https://github.com/david-engelmann/sketchybar) menu bar
+
+**Upstream**
+
+25 merged pull requests in [`warp`](https://github.com/warpdotdev/warp/pulls?q=is%3Apr+is%3Amerged+author%3Adavid-engelmann), [`doccano-client`](https://github.com/doccano/doccano-client/pulls?q=is%3Apr+is%3Amerged+author%3Adavid-engelmann), [`opam-repository`](https://github.com/ocaml/opam-repository/pulls?q=is%3Apr+is%3Amerged+author%3Adavid-engelmann), [`helmor`](https://github.com/dohooo/helmor/pulls?q=is%3Apr+is%3Amerged+author%3Adavid-engelmann), [`turbodbc`](https://github.com/blue-yonder/turbodbc/pulls?q=is%3Apr+is%3Amerged+author%3Adavid-engelmann), and&nbsp;others.
+
+</details>
+
 
 ### Skills
 
