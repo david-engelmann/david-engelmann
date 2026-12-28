@@ -368,7 +368,7 @@ See the Databricks results for <a href="https://github.com/david-engelmann/zerob
 
 <a id="list-workspace"></a>**A workspace for people and agents**
 
-Reliable agent loops on top of LLMs. Tool design, MCP servers, retrieval, evaluation, and the rest of the work that sits between a demo and something you'd actually&nbsp;ship.
+[`maidan`](https://github.com/david-engelmann/maidan) is one board for people and agents. The other nine are small tools for when many agents work at the same&nbsp;time.
 
 - [`maidan`](https://github.com/david-engelmann/maidan) A shared workspace where people and AI agents work as one&nbsp;team. <sub>[Website](https://maidan.world)&nbsp;·&nbsp;[Live&nbsp;demo](https://try.maidan.world)</sub>
 - [`dibs`](https://github.com/david-engelmann/dibs) Agents claim tasks from one list, one holder at a&nbsp;time. Linked to&nbsp;[`wayside`](https://github.com/david-engelmann/wayside).
@@ -383,7 +383,7 @@ Reliable agent loops on top of LLMs. Tool design, MCP servers, retrieval, evalua
 
 <a id="list-guards"></a>**Guards for agents**
 
-Hardened sandboxes for coding agents to run in. Allowlisted egress, policy-brokered container access, supervisor SDKs, and reference solver / verifier / refiner&nbsp;loops.
+Four guards decide what an agent may do and for how long. [`peira`](https://github.com/david-engelmann/peira) and [`wyrd-ai`](https://github.com/david-engelmann/wyrd-ai) measure how a model can be fooled, and [`trammel`](https://github.com/david-engelmann/trammel) stops it from making up&nbsp;names.
 
 - [`ironpost`](https://github.com/david-engelmann/ironpost) A firewall for agents. Every command is allowed, blocked, rewritten, or held for a second&nbsp;look. Linked to [`nightlatch`](https://github.com/david-engelmann/nightlatch), [`mayflybox`](https://github.com/david-engelmann/mayflybox), and&nbsp;[`arvin`](https://github.com/david-engelmann/arvin). <sub>[Live&nbsp;demo](https://david-engelmann.github.io/ironpost/playground/)&nbsp;·&nbsp;[crates.io](https://crates.io/crates/ironpost)&nbsp;·&nbsp;[PyPI](https://pypi.org/project/ironpost/)</sub>
 - [`nightlatch`](https://github.com/david-engelmann/nightlatch) Gives agents short passes so they never see the real&nbsp;key. Linked to [`ironpost`](https://github.com/david-engelmann/ironpost), [`mayflybox`](https://github.com/david-engelmann/mayflybox), and&nbsp;[`arvin`](https://github.com/david-engelmann/arvin). <sub>[crates.io](https://crates.io/crates/nightlatch)</sub>
@@ -435,7 +435,7 @@ Hardened sandboxes for coding agents to run in. Allowlisted egress, policy-broke
 
 <a id="list-systems"></a>**Systems and developer tools**
 
-Bridges between agents and the rest of an engineer's stack. Debuggers over DAP/MCP, terminal automation, PR evidence pipelines, multi-agent&nbsp;workbenches.
+A database, a simulated stock exchange, GPU tools, clients for other services, and my own Mac setup. Most of them are not about agents, but [`telorama`](https://github.com/david-engelmann/telorama) draws agent sessions and [`glasspane`](https://github.com/david-engelmann/glasspane) lets an agent&nbsp;debug.
 
 - [`panegrid`](https://github.com/david-engelmann/panegrid) A GPU chart engine. Scans 10 million rows in under 5 ms and keeps every&nbsp;spike. Linked to [`trammel`](https://github.com/david-engelmann/trammel), [`backsplice`](https://github.com/david-engelmann/backsplice), [`proofmark`](https://github.com/david-engelmann/proofmark), and&nbsp;[`chronicle-impact`](https://github.com/david-engelmann/chronicle-impact). <sub>[Live&nbsp;demo](https://david-engelmann.github.io/panegrid/)</sub>
 - [`backsplice`](https://github.com/david-engelmann/backsplice) Walks a wrong value back through C, Rust, and Python to where it&nbsp;began. Linked to&nbsp;[`panegrid`](https://github.com/david-engelmann/panegrid). <sub>[Live&nbsp;demo](https://david-engelmann.github.io/backsplice/)&nbsp;·&nbsp;[crates.io](https://crates.io/crates/backsplice)&nbsp;·&nbsp;[PyPI](https://pypi.org/project/backsplice/)</sub>
