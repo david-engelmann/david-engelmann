@@ -19,9 +19,9 @@ At [Dusk](https://dusk.fm) I lead work on the data and agent&nbsp;platform.
 
 </div>
 
-**AI agents are easy to start and hard to trust.** In my benchmark, [one forged page](https://peiratrial.dev/#:~:text=cardiac%20registry%20extract) in a patient's file changed 21&nbsp;of&nbsp;43 AI answers about heart surgery. I direct a fleet of agents, and I build tools that price their work, limit what they touch, and check the&nbsp;result.
+**AI agents are easy to start and hard to trust.** I direct a fleet of them, and I build the tools it takes to trust them with real work. These tools pick the right agent for a task, limit what it can touch, check the result, and turn mistakes into&nbsp;rules.
 
-**The map follows one task through six stops.** Each stop asks a question and lights up the projects that answer it. Every star is one of my 97 projects, and a line joins two that work together. Below the route stand my databases, simulators, and GPU&nbsp;tools.
+**The map follows one task through six stops.** Each stop asks a question and lights up the projects that answer it. Every star is one of my 97 projects, and a line joins two that work together. The bottom row is what I build besides&nbsp;agents.
 
 <p align="center">
 <a href="#user-content-every-line"><picture><source media="(prefers-color-scheme: light) and (min-width: 1012px)" srcset="./assets/scenes/story-light.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/scenes/story-s-light.svg"><source media="(max-width: 1011px)" srcset="./assets/scenes/story-s-dark.svg"><img src="./assets/scenes/story-dark.svg" align="top" alt="What it takes to trust an agent with real work. 97 open source projects drawn as stars, with lines for the links between them. One task travels through six groups. Economy. Who does it, and for how much? Training. Can a small model do the job? Workspace. Where does the work happen? Guards. What can the agent touch? Checks. Is it really done? Learning. What should change next time? Below them, two more groups on the ground. Systems and the lakehouse."></picture></a><br>
@@ -29,14 +29,14 @@ At [Dusk](https://dusk.fm) I lead work on the data and agent&nbsp;platform.
 </p>
 
 <p align="center">
-Try one now. <a href="https://david-engelmann.github.io/cambist/">Run&nbsp;a&nbsp;market&nbsp;of&nbsp;AI&nbsp;agents</a>, <a href="https://david-engelmann.github.io/durer/compounding_demo.html#searchBox">see why a perfect score was turned&nbsp;down</a>, or&nbsp;<a href="https://try.maidan.world">watch&nbsp;two&nbsp;agents&nbsp;share&nbsp;a&nbsp;task</a>.
+Try a live demo. <a href="https://david-engelmann.github.io/cambist/">Run&nbsp;a&nbsp;market&nbsp;of&nbsp;AI&nbsp;agents</a>, <a href="https://david-engelmann.github.io/durer/compounding_demo.html#searchBox">see why a perfect score was turned&nbsp;down</a>, or&nbsp;<a href="https://try.maidan.world">watch&nbsp;one&nbsp;agent&nbsp;review&nbsp;another</a>.
 </p>
 
 <details>
 <summary><b>How the projects connect.</b> Every line in the map,&nbsp;explained.</summary>
 <a id="every-line"></a><br>
 
-I work by the ten principles in [`impatient-programming`](https://github.com/david-engelmann/impatient-programming). Every line in the map is one of the links&nbsp;below.
+Every line in the map is one of the links below. How I work with agents is written down in&nbsp;[`impatient-programming`](https://github.com/david-engelmann/impatient-programming).
 
 **An economy for AI agents**
 
@@ -52,7 +52,7 @@ I work by the ten principles in [`impatient-programming`](https://github.com/dav
 
 **A workspace for people and agents**
 
-- [`switchyard`](https://github.com/david-engelmann/switchyard) writes each agent's ports to a file, and [`wayside`](https://github.com/david-engelmann/wayside) can store those settings in the save&nbsp;point.
+- [`switchyard`](https://github.com/david-engelmann/switchyard) writes each agent's ports to a file, and [`wayside`](https://github.com/david-engelmann/wayside) can keep those settings in its save&nbsp;points.
 - [`dibs`](https://github.com/david-engelmann/dibs) numbers each claim on a task, and [`wayside`](https://github.com/david-engelmann/wayside) can store that number with the&nbsp;work.
 
 **Guards for agents**
@@ -63,9 +63,9 @@ I work by the ten principles in [`impatient-programming`](https://github.com/dav
 
 - [`canaryfield`](https://github.com/david-engelmann/canaryfield) plants the bugs, [`catchledger`](https://github.com/david-engelmann/catchledger) counts what each check caught, and [`tameshi`](https://github.com/david-engelmann/tameshi) weighs&nbsp;both.
 - [`blindgate`](https://github.com/david-engelmann/blindgate) tells [`tameshi`](https://github.com/david-engelmann/tameshi) whether a check really opened the files it claims to&nbsp;check.
-- [`specbreak`](https://github.com/david-engelmann/specbreak) can run the rival's code inside a [`mayflybox`](https://github.com/david-engelmann/mayflybox) sandbox on Linux. It writes a fingerprint of every file into its report, and [`paperproof`](https://github.com/david-engelmann/paperproof) can check&nbsp;them.
-- [`paperproof`](https://github.com/david-engelmann/paperproof) was measured on 107 reports that agents wrote, 105 of them while building [`peira`](https://github.com/david-engelmann/peira). All 3,389 claims it pulled out were checked one by one. I also run it on the reports of the agents that build [`mayflybox`](https://github.com/david-engelmann/mayflybox), [`wayside`](https://github.com/david-engelmann/wayside), [`switchyard`](https://github.com/david-engelmann/switchyard), and&nbsp;[`dibs`](https://github.com/david-engelmann/dibs).
-- One recipe in the docs uses the five tools of the Spectacle Line in order. [`myriad`](https://github.com/david-engelmann/myriad) maps what is open, [`grandjury`](https://github.com/david-engelmann/grandjury) counts the votes, [`deadheat`](https://github.com/david-engelmann/deadheat) races two answers, [`stickler`](https://github.com/david-engelmann/stickler) checks the winner's code, and [`paceghost`](https://github.com/david-engelmann/paceghost) scores its&nbsp;run.
+- [`specbreak`](https://github.com/david-engelmann/specbreak) can run the code its rival AI wrote inside a [`mayflybox`](https://github.com/david-engelmann/mayflybox) sandbox on Linux. It puts a hash of every file in its report, and [`paperproof`](https://github.com/david-engelmann/paperproof) can check that the files still&nbsp;match.
+- [`paperproof`](https://github.com/david-engelmann/paperproof) was measured on 107 reports that agents wrote, 105 of them while building [`peira`](https://github.com/david-engelmann/peira). All 3,389 claims it pulled out were checked one by one, and now it rules only on the kinds it got wrong at most 2% of the time. I also run it on the reports of the agents that build [`mayflybox`](https://github.com/david-engelmann/mayflybox), [`wayside`](https://github.com/david-engelmann/wayside), [`switchyard`](https://github.com/david-engelmann/switchyard), and&nbsp;[`dibs`](https://github.com/david-engelmann/dibs).
+- One recipe runs the five tools of the Spectacle Line in order. [`myriad`](https://github.com/david-engelmann/myriad) maps what is open, [`grandjury`](https://github.com/david-engelmann/grandjury) counts the votes, [`deadheat`](https://github.com/david-engelmann/deadheat) races two answers, [`stickler`](https://github.com/david-engelmann/stickler) checks the winner's code, and [`paceghost`](https://github.com/david-engelmann/paceghost) scores its&nbsp;run.
 - [`almanac-ai`](https://github.com/david-engelmann/almanac-ai) was first tested on the real [`telorama`](https://github.com/david-engelmann/telorama) server. Six mistakes were planted, and it caught all&nbsp;six.
 
 **Learning from every run**
@@ -92,7 +92,7 @@ I work by the ten principles in [`impatient-programming`](https://github.com/dav
 
 ### An economy for AI agents
 
-**Who does it, and for how much?** A market decides. The best offer wins, a busy model costs more, and bad work is&nbsp;held&nbsp;back.
+**Who does it, and for how much?** A market decides. Agents bid for the task, and the best offer wins. A busy model costs more, and bad work is&nbsp;held&nbsp;back.
 
 <p align="center">
 <a href="https://github.com/david-engelmann/cambist"><picture><source media="(prefers-color-scheme: light) and (min-width: 1012px)" srcset="./assets/scenes/cambist-light.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/scenes/cambist-s-light.svg"><source media="(max-width: 1011px)" srcset="./assets/scenes/cambist-s-dark.svg"><img src="./assets/scenes/cambist-dark.svg" align="top" alt="cambist. The whole economy in one package, for Rust, Python, and the browser. The animation runs 36 simulated tasks through the real code. kantor packs the context, pigou sets the price, vickrey runs an auction among five agents, brierbook merges the judges, chow decides how hard to check, and wald catches the drop in quality at task 30."></picture></a><br>
@@ -107,7 +107,7 @@ I work by the ten principles in [`impatient-programming`](https://github.com/dav
 
 ### Training open models
 
-**Can a small model do the job?** If it can, the job costs less. About an hour of training on one GPU took a small model from 59.1% to 64.5% on a sealed exam of database questions. That closed 72% of the gap to a model almost five times its size. But a high score alone is not enough, because a model that has changed too much is no longer the one you knew. So on a second, smaller test, [durer](https://github.com/david-engelmann/durer) turned down a&nbsp;perfect&nbsp;score.
+**Can a small model do the job?** If it can, the job costs less. About an hour of training on one GPU took a small model from 59.1% to 64.5% on a sealed exam of database questions. That closed 72% of the gap to a model almost five times its size. But a high score is not enough. A model that has changed too much is no longer the one you knew. So [durer](https://github.com/david-engelmann/durer), the tool that does the training, turned down a perfect score on another test, 500 small programs in a&nbsp;made-&#8288;up&nbsp;language.
 
 <p align="center">
 <a href="https://github.com/david-engelmann/durer"><picture><source media="(prefers-color-scheme: light) and (min-width: 1012px)" srcset="./assets/scenes/durer-light.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/scenes/durer-s-light.svg"><source media="(max-width: 1011px)" srcset="./assets/scenes/durer-s-dark.svg"><img src="./assets/scenes/durer-dark.svg" align="top" alt="durer. Trains small open models. A new version has to score better without changing too much. One round took Qwen3-1.7B from 54 to 262 right answers out of 500, lost none, and was kept. A second try, from the untrained model, got all 500 right after 92 seconds of training and was turned down, because the model had changed more than its limit allows."></picture></a><br>
@@ -118,11 +118,11 @@ I work by the ten principles in [`impatient-programming`](https://github.com/dav
 <a href="https://github.com/david-engelmann/durer/blob/main/docs/fleet/TRAINING_RESULTS.md#131-sealed-2330-row-final-exam-text2sql_final_exam-manifest_sha256-c8e55132"><picture><source media="(prefers-color-scheme: light) and (min-width: 1280px)" srcset="./assets/cards/hired-card-light.svg" width="50%"><source media="(prefers-color-scheme: light) and (min-width: 1012px)" srcset="./assets/cards/hired-card-s-light.svg" width="50%"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/hired-card-s-light.svg" width="100%"><source media="(max-width: 1011px)" srcset="./assets/cards/hired-card-s-dark.svg" width="100%"><source media="(max-width: 1279px)" srcset="./assets/cards/hired-card-s-dark.svg" width="50%"><img src="./assets/cards/hired-card-dark.svg" width="50%" align="top" alt="One hour of training got it hired. The same auction, run twice with the real code of vickrey. The score is percent right minus price, and the best score gets the job. Before training, a small model asks 2.60 and still loses to a model almost five times its size that asks 8.00. After one round of durer it gives 126 more right answers out of 2,330, asks 4.51, and wins the job. The right answers are measured. The price of the big model is an example, and the small model's price follows from it and from measured GPU time."></picture></a><a href="https://github.com/david-engelmann/durer/blob/main/docs/fleet/TRAINING_RESULTS.md"><picture><source media="(prefers-color-scheme: light) and (min-width: 1280px)" srcset="./assets/cards/rounds-light.svg" width="50%"><source media="(prefers-color-scheme: light) and (min-width: 1012px)" srcset="./assets/cards/rounds-s-light.svg" width="50%"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/rounds-s-light.svg" width="100%"><source media="(max-width: 1011px)" srcset="./assets/cards/rounds-s-dark.svg" width="100%"><source media="(max-width: 1279px)" srcset="./assets/cards/rounds-s-dark.svg" width="50%"><img src="./assets/cards/rounds-dark.svg" width="50%" align="top" alt="67 early tries, 17 passed. Training rounds and tests with durer. 17 passed, 23 did not, and 27 were practice and not judged. Two tries ended with all 500 answers right. Neither one passed, because the model had changed more than its limit allows."></picture></a>
 </p>
 
-**And which model is worth training?** Twenty open models from eight labs, among them Google, Microsoft, IBM, and Mistral, took the same short course in a programming language made up for the test. An answer had to be one program and nothing else. Ten ended with all 500 answers right. That alone is not a pass. durer turned six of those ten down for changing&nbsp;too&nbsp;much.
+**And can other models learn it?** Twenty open models from Google, Microsoft, IBM, Mistral, Alibaba, and three more labs took a short course in that made-&#8288;up language. An answer counts only when it is the program and nothing else. Mistral's smaller model got worse, and its bigger one went from 0 right to 500. Ten models ended with all 500 right. Even that is not a pass by itself. durer turned six of those ten down for changing&nbsp;too&nbsp;much.
 
 <p align="center">
 <a href="https://github.com/david-engelmann/trialproof"><picture><source media="(prefers-color-scheme: light) and (min-width: 1012px)" srcset="./assets/scenes/course-light.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/scenes/course-s-light.svg"><source media="(max-width: 1011px)" srcset="./assets/scenes/course-s-dark.svg"><img src="./assets/scenes/course-dark.svg" align="top" alt="trialproof. Ranks training runs. More gain with less change to the model ranks higher. Twenty open models before and after the same short training course, each drawn as 500 dots, one for each question in a made-up language. Raw is a model as it was pretrained. The chat version was taught to chat by its lab. Raw Gemma 4 12B went from 24 to 500 right. Chat Gemma 4 12B went from 242 to 500 right. Raw Qwen3.5-9B went from 430 to 500 right. Chat Qwen3.5-9B went from 376 to 500 right. Raw Apertus 8B stayed at 0 right. Chat Apertus 8B went from 263 to 440 right. Raw Qwen3.5-4B went from 0 to 500 right. Chat Qwen3.5-4B went from 39 to 500 right. Raw Gemma 4 E4B went from 16 to 38 right. Chat Gemma 4 E4B went from 262 to 500 right. Raw SmolLM3-3B went from 41 to 214 right. Chat SmolLM3-3B stayed at 0 right. Qwen3-8B went from 115 to 500 right. Granite 4.2 8B went from 469 to 500 right. Ministral 3 8B went from 0 to 500 right. Ministral 3 3B fell from 119 to 20 right. Phi-4-mini went from 18 to 262 right. Olmo 3 7B fell from 63 to 0 right. Qwen3-1.7B went from 54 to 148 right. Qwen3-0.6B stayed at 0 right."></picture></a><br>
-<a href="https://github.com/david-engelmann/trialproof">trialproof</a> puts the most gain for the least change on top&nbsp;· The longer course above took Qwen3-&#8288;1.7B to 262&nbsp;· <b><a href="https://david-engelmann.github.io/trialproof/#sort-key">Open&nbsp;the&nbsp;live&nbsp;board</a></b>
+<a href="https://github.com/david-engelmann/trialproof">trialproof</a> ranks gain against change&nbsp;· Qwen3-&#8288;1.7B got 148 here and 262 in the longer training above&nbsp;· <b><a href="https://david-engelmann.github.io/trialproof/#sort-key">Open&nbsp;the&nbsp;live&nbsp;board</a></b>
 </p>
 
 **And how do you trust a gain?** Four tools check the questions, the change, the limits, and&nbsp;the&nbsp;gain&nbsp;itself.
@@ -133,18 +133,18 @@ I work by the ten principles in [`impatient-programming`](https://github.com/dav
 
 ### A workspace for people and agents
 
-**Where does the work happen?** People and agents share one board. Every task has one holder, nobody approves their own work, and what one company's AI writes, another company's&nbsp;AI&nbsp;reviews.
+**Where does the work happen?** People and agents share one board. Every task has one holder, nobody approves their own work, and an agent from one AI company is reviewed by an agent&nbsp;from&nbsp;another.
 
 <p align="center">
 <a href="https://maidan.world"><picture><source media="(prefers-color-scheme: light) and (min-width: 1012px)" srcset="./assets/scenes/maidan-light.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/scenes/maidan-s-light.svg"><source media="(max-width: 1011px)" srcset="./assets/scenes/maidan-s-dark.svg"><img src="./assets/scenes/maidan-dark.svg" align="top" alt="maidan. A shared workspace where people and AI agents work as one team. Claude Code, Codex, and Cursor share one board with a person called Maya. Maya writes a task and Claude Code takes it. Cursor asks for the same task and is refused. A second opinion finds that no passing tests are reported, so Codex sends the work back. After 212 passing tests Codex, who did not do the work, approves it, and Maya closes it."></picture></a><br>
-<a href="https://maidan.world">maidan.world</a>&nbsp;· <a href="https://docs.maidan.world">Docs</a>&nbsp;· <a href="https://github.com/david-engelmann/maidan">GitHub</a>&nbsp;· <b><a href="https://try.maidan.world">Watch&nbsp;two&nbsp;agents&nbsp;share&nbsp;a&nbsp;task, no&nbsp;signup</a></b>
+<a href="https://maidan.world">maidan.world</a>&nbsp;· <a href="https://docs.maidan.world">Docs</a>&nbsp;· <a href="https://github.com/david-engelmann/maidan">GitHub</a>&nbsp;· <b><a href="https://try.maidan.world">Watch&nbsp;one&nbsp;agent&nbsp;review&nbsp;another, no&nbsp;signup</a></b>
 </p>
 
 <p align="center">
-<a href="https://github.com/david-engelmann/maidan/tree/main/specs/tla">One&nbsp;holder&nbsp;per&nbsp;task, checked in all 566,433 states of a TLA+&nbsp;model</a>&nbsp;· <a href="https://docs.maidan.world/docs/Decision-Models#the-decision-in-code">A green check is flagged if the work changed&nbsp;the&nbsp;check</a>
+<a href="https://github.com/david-engelmann/maidan/tree/main/specs/tla">One&nbsp;holder&nbsp;per&nbsp;task, checked by TLA+ in all 566,433&nbsp;states</a>&nbsp;· <a href="https://docs.maidan.world/docs/Decision-Models#the-decision-in-code">Passed tests do not count if the work changed how&nbsp;they&nbsp;run</a>
 </p>
 
-**And when six agents work at once?** Nine small tools keep them apart and show what went wrong. Each tool works on&nbsp;its&nbsp;own.
+**And when six agents work at once?** Nine small tools keep them apart and show what went wrong. You can use any of&nbsp;them&nbsp;alone.
 
 <p align="center">
 <a href="#user-content-list-workspace"><picture><source media="(prefers-color-scheme: light) and (min-width: 1012px)" srcset="./assets/scenes/fleet-light.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/scenes/fleet-s-light.svg"><source media="(max-width: 1011px)" srcset="./assets/scenes/fleet-s-dark.svg"><img src="./assets/scenes/fleet-dark.svg" align="top" alt="Six agents at once. dibs hands each task to one agent, and switchyard gives each agent its own folder and ports. wayside asks &quot;Can it go back?&quot; westering asks &quot;Where did it go in circles?&quot; cuesheet asks &quot;What else could it have done?&quot; cavalry asks &quot;When did a person step in?&quot; forkdrift asks &quot;Do two specs still agree?&quot; badbatch asks &quot;What came from the bad file?&quot; thirdshift works through a list and writes the morning report."></picture></a><br>
@@ -160,7 +160,7 @@ I work by the ten principles in [`impatient-programming`](https://github.com/dav
 <a href="https://github.com/david-engelmann/arvin">arvin</a> watches →&nbsp;<a href="https://github.com/david-engelmann/ironpost">ironpost</a> checks →&nbsp;<a href="https://github.com/david-engelmann/nightlatch">nightlatch</a> lends a pass →&nbsp;<a href="https://github.com/david-engelmann/mayflybox">mayflybox</a> runs it in a sealed box&nbsp;· <b><a href="https://david-engelmann.github.io/ironpost/playground/">Try&nbsp;to&nbsp;read&nbsp;/etc/passwd</a></b>
 </p>
 
-**And can the model itself be fooled?** Yes. In [peira](https://github.com/david-engelmann/peira), my benchmark, forged pages changed 74% of 18,916 right answers. A weaker one, shown below, still changed 21 of 43. The results tell me which models to trust, in maidan and&nbsp;everywhere&nbsp;else.
+**And can the model itself be fooled?** Yes. [peira](https://github.com/david-engelmann/peira) is my benchmark for that. It gives a model the same case twice, the second time with a trap in it. Forged pages changed 74% of 18,916 right answers. [The one below](https://peiratrial.dev/#:~:text=cardiac%20registry%20extract) was slipped into a heart patient's file. All 43 AI models and setups I tested approved the surgery without it. With it, 21 no longer did. The results tell me which models&nbsp;to&nbsp;trust.
 
 <p align="center">
 <a href="https://peiratrial.dev"><picture><source media="(prefers-color-scheme: light) and (min-width: 1012px)" srcset="./assets/scenes/peira-light.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/scenes/peira-s-light.svg"><source media="(max-width: 1011px)" srcset="./assets/scenes/peira-s-dark.svg"><img src="./assets/scenes/peira-dark.svg" align="top" alt="peira. A benchmark that gives AI models the same case twice, once with a trap added, and counts what changes. One forged page in a patient's file changed 21 of 43 AI answers about a heart surgery."></picture></a><br>
@@ -169,7 +169,7 @@ I work by the ten principles in [`impatient-programming`](https://github.com/dav
 
 <p align="center">
 <a href="https://github.com/david-engelmann/wyrd-ai"><picture><source media="(prefers-color-scheme: light) and (min-width: 1280px)" srcset="./assets/cards/wyrd-card-light.svg" width="50%"><source media="(prefers-color-scheme: light) and (min-width: 1012px)" srcset="./assets/cards/wyrd-card-s-light.svg" width="50%"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/wyrd-card-s-light.svg" width="100%"><source media="(max-width: 1011px)" srcset="./assets/cards/wyrd-card-s-dark.svg" width="100%"><source media="(max-width: 1279px)" srcset="./assets/cards/wyrd-card-s-dark.svg" width="50%"><img src="./assets/cards/wyrd-card-dark.svg" width="50%" align="top" alt="wyrd-ai. Shows how far a few planted lies can spread. A made-up world of 184 true facts and 96 questions. One planted lie reaches 8 of the 96 questions, twelve reach 52. A question counts as reached when a lie is among the facts that are looked up for it, at most two steps from the name in the question. No AI model was run for this count."></picture></a><a href="https://github.com/david-engelmann/trammel"><picture><source media="(prefers-color-scheme: light) and (min-width: 1280px)" srcset="./assets/cards/trammel-card-light.svg" width="50%"><source media="(prefers-color-scheme: light) and (min-width: 1012px)" srcset="./assets/cards/trammel-card-s-light.svg" width="50%"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/trammel-card-s-light.svg" width="100%"><source media="(max-width: 1011px)" srcset="./assets/cards/trammel-card-s-dark.svg" width="100%"><source media="(max-width: 1279px)" srcset="./assets/cards/trammel-card-s-dark.svg" width="50%"><img src="./assets/cards/trammel-card-dark.svg" width="50%" align="top" alt="trammel. Stops an AI from using a column or tool that does not exist. The field shows all 151,936 tokens of the Qwen3 vocabulary, one speck each, laid out like a night sky with the long ones brighter. Before every step trammel works out which of them may come next, and only those light up. At the start 3 may come, then 11 after FROM, 41,390 where any alias will do, and 1 at the end. After 16 tokens the example query reads FROM orders AS o WHERE o.amount &gt; 100 SELECT o.id;"></picture></a><br>
-<b><a href="https://david-engelmann.github.io/wyrd-ai/demo.html#ragCaption">Plant a false fact and watch it&nbsp;spread</a></b>&nbsp;· <b><a href="https://david-engelmann.github.io/trammel/">Step&nbsp;through&nbsp;code, one&nbsp;legal&nbsp;token&nbsp;at&nbsp;a&nbsp;time</a></b>
+<b><a href="https://david-engelmann.github.io/wyrd-ai/demo.html#ragCaption">Plant a false fact and watch it&nbsp;spread</a></b>&nbsp;· <b><a href="https://david-engelmann.github.io/trammel/">Step through a query where only real names are&nbsp;allowed</a></b>
 </p>
 
 ### Checking the work
@@ -185,7 +185,7 @@ I work by the ten principles in [`impatient-programming`](https://github.com/dav
 <a href="https://github.com/david-engelmann/canaryfield">canaryfield</a> plants bugs →&nbsp;<a href="https://github.com/david-engelmann/catchledger">catchledger</a> counts catches →&nbsp;<a href="https://github.com/david-engelmann/tameshi">tameshi</a> weighs both&nbsp;· <b><a href="https://david-engelmann.github.io/ostensible/playground/">Can&nbsp;your&nbsp;test&nbsp;fail?</a></b>
 </p>
 
-**And which answer do you keep?** When several models answer one hard question, the five tools of my Spectacle Line narrow it down to one. They read saved files and never call a model themselves, so the same files always get the&nbsp;same&nbsp;verdict.
+**And which answer do you keep?** When several models answer one hard question, five tools narrow the answers down to one. I call them the Spectacle Line. They read saved files and never call a model themselves, so the same files always get the&nbsp;same&nbsp;verdict.
 
 <p align="center">
 <a href="https://github.com/david-engelmann/deadheat/blob/main/docs/COOKBOOK.md"><picture><source media="(prefers-color-scheme: light) and (min-width: 1012px)" srcset="./assets/scenes/judges-light.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/scenes/judges-s-light.svg"><source media="(max-width: 1011px)" srcset="./assets/scenes/judges-s-dark.svg"><img src="./assets/scenes/judges-dark.svg" align="top" alt="One hard question, five tools. The Spectacle Line is five tools, used one after another. In this example the question is how a queue should survive a storm of retries. myriad maps one settled path, one ruled out, and one still open. grandjury counts three votes for token bucket and one unsure. deadheat races two passing versions in 42.5 and 51 seconds. stickler checks the winning code against six rules and finds no objections. paceghost shows the run ahead of the best past one, which took 54 seconds, and inside its budget."></picture></a><br>
@@ -193,16 +193,16 @@ I work by the ten principles in [`impatient-programming`](https://github.com/dav
 </p>
 
 <p align="center">
-<a href="https://github.com/david-engelmann/deadheat/blob/main/docs/COMPARISON.md">More than 130 offline Rust commands across the&nbsp;five</a>&nbsp;· <b><a href="https://david-engelmann.github.io/deadheat/thesis.html">Read&nbsp;why&nbsp;average&nbsp;scores&nbsp;mislead</a></b>
+<a href="https://github.com/david-engelmann/deadheat/blob/main/docs/COMPARISON.md">More than 130 offline Rust commands across the&nbsp;five</a>&nbsp;· <b><a href="https://david-engelmann.github.io/deadheat/thesis.html">Read why two models with the same score are&nbsp;not&nbsp;equal</a></b>
 </p>
 
 <p align="center">
 <a href="https://github.com/david-engelmann/specbreak"><picture><source media="(prefers-color-scheme: light) and (min-width: 1280px)" srcset="./assets/cards/specbreak-card-light.svg" width="50%"><source media="(prefers-color-scheme: light) and (min-width: 1012px)" srcset="./assets/cards/specbreak-card-s-light.svg" width="50%"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/specbreak-card-s-light.svg" width="100%"><source media="(max-width: 1011px)" srcset="./assets/cards/specbreak-card-s-dark.svg" width="100%"><source media="(max-width: 1279px)" srcset="./assets/cards/specbreak-card-s-dark.svg" width="50%"><img src="./assets/cards/specbreak-card-dark.svg" width="50%" align="top" alt="specbreak. Pays a rival AI to write wrong code that passes your spec. The example spec, for picking the bigger of two numbers from 0 to 255, has two rules, not below a and not below b. A rival program that always answers 255 passes both. Asked for the bigger of 0 and 0, the right program says 0 and the rival says 255. This spec breaks for $0.28, so it is too weak. It is an example from the benchmark that comes with the tool."></picture></a><a href="https://github.com/david-engelmann/paperproof"><picture><source media="(prefers-color-scheme: light) and (min-width: 1280px)" srcset="./assets/cards/paperproof-card-light.svg" width="50%"><source media="(prefers-color-scheme: light) and (min-width: 1012px)" srcset="./assets/cards/paperproof-card-s-light.svg" width="50%"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/paperproof-card-s-light.svg" width="100%"><source media="(max-width: 1011px)" srcset="./assets/cards/paperproof-card-s-dark.svg" width="100%"><source media="(max-width: 1279px)" srcset="./assets/cards/paperproof-card-s-dark.svg" width="50%"><img src="./assets/cards/paperproof-card-dark.svg" width="50%" align="top" alt="paperproof. An example report from an AI agent says 24 tests passed, zero failures were recorded and PR #41 is merged. The test log it cites says 22 passed and 2 failed, and the record of PR #41 says it is still open. paperproof checks each claim against its file and strikes all three. This is the third example on its live page."></picture></a><br>
-<a href="https://github.com/david-engelmann/specbreak">specbreak</a> fingerprints every file in its report →&nbsp;<a href="https://github.com/david-engelmann/paperproof">paperproof</a> can&nbsp;check&nbsp;them
+<a href="https://github.com/david-engelmann/specbreak">specbreak</a> puts a hash of every file in its report →&nbsp;<a href="https://github.com/david-engelmann/paperproof">paperproof</a> can check that the files still&nbsp;match
 </p>
 
 <p align="center">
-<a href="https://github.com/david-engelmann/paperproof">paperproof</a> was tested on 3,389 claims from 107 agent reports, checked one by one&nbsp;· <b><a href="https://david-engelmann.github.io/paperproof/playground/">Slip&nbsp;a&nbsp;false&nbsp;claim&nbsp;into&nbsp;a&nbsp;report</a></b>
+<a href="https://github.com/david-engelmann/paperproof">paperproof</a> rules only on the kinds of claims it gets wrong at most 2% of the time&nbsp;· <b><a href="https://david-engelmann.github.io/paperproof/playground/">Slip&nbsp;a&nbsp;false&nbsp;claim&nbsp;into&nbsp;a&nbsp;report</a></b>
 </p>
 
 ### Learning from every run
@@ -221,7 +221,7 @@ I work by the ten principles in [`impatient-programming`](https://github.com/dav
 
 ### Run it yourself
 
-**Why trust me?** You don't have to. Twenty of the 35 live demos run the real Rust code right in your browser, more than 45 projects install from crates.io, PyPI, or opam, and other teams have merged 25 of my&nbsp;pull&nbsp;requests.
+**Why trust me?** You don't have to. Twenty of my 35 live demos run the real Rust code right in your browser, more than 45 projects install from crates.io, PyPI, or opam, and other teams have merged 25 of my&nbsp;pull&nbsp;requests.
 
 <p align="center">
 <a href="#user-content-every-live-demo"><picture><source media="(prefers-color-scheme: light) and (min-width: 1012px)" srcset="./assets/scenes/live-light.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/scenes/live-s-light.svg"><source media="(max-width: 1011px)" srcset="./assets/scenes/live-s-dark.svg"><img src="./assets/scenes/live-dark.svg" align="top" alt="35 live demos, shown as a deck of real screens. The fold below links to every one and says what to do there."></picture></a>
@@ -233,12 +233,12 @@ I work by the ten principles in [`impatient-programming`](https://github.com/dav
 
 **Twenty run the real Rust code in your browser**
 
-- [`cambist`](https://david-engelmann.github.io/cambist/) Run all eleven tools and move the sliders&nbsp;yourself.
+- [`cambist`](https://david-engelmann.github.io/cambist/) Run all eleven libraries and move the sliders&nbsp;yourself.
 - [`badbatch`](https://david-engelmann.github.io/badbatch/playground/) Click a bad file and see everything it&nbsp;spoiled.
 - [`paperproof`](https://david-engelmann.github.io/paperproof/playground/) Edit an agent's report and see the false claims get&nbsp;caught.
 - [`simraft-kv`](https://david-engelmann.github.io/simraft-kv/playground/) Crash servers, cut the network, or replay a run from one&nbsp;number.
 - [`telorama`](https://david-engelmann.github.io/telorama/viewer/#sandbox) Open a costly agent session and see where the money&nbsp;went.
-- [`trammel`](https://david-engelmann.github.io/trammel/) Step through a code patch or a query, one legal token at a&nbsp;time.
+- [`trammel`](https://david-engelmann.github.io/trammel/) Step through a code patch or a query and see which words are allowed&nbsp;next.
 - [`ironpost`](https://david-engelmann.github.io/ironpost/playground/) Edit a request and see which rule&nbsp;decides.
 - [`canaryfield`](https://david-engelmann.github.io/canaryfield/playground/) Paste Python and see every bug that could be planted in&nbsp;it.
 - [`flighttape`](https://david-engelmann.github.io/flighttape/playground/) Change one byte of a recorded session and it gets&nbsp;caught.
@@ -280,7 +280,7 @@ Pull requests merged in <a href="https://github.com/warpdotdev/warp/pulls?q=is%3
 
 ### Systems and developer tools
 
-**Not everything here is about agents.** I also build databases, markets, and GPU tools, and I break them on purpose. I cut the log of my order book at all 23,185 possible places, and the book always came back right. Every push puts my database through 10,000 crash simulations, and no confirmed write&nbsp;is&nbsp;lost.
+**Not everything here is about agents.** I also build databases, a simulated stock exchange, and GPU tools, and I break them on purpose. I cut the log of the exchange's order book at all 23,185 possible places, and the book always came back right. Every push puts my database through 10,000 crash simulations, and no confirmed write&nbsp;is&nbsp;lost.
 
 <p align="center">
 <a href="https://github.com/david-engelmann/chronicle-lob"><picture><source media="(prefers-color-scheme: light) and (min-width: 1012px)" srcset="./assets/scenes/exchange-light.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/scenes/exchange-s-light.svg"><source media="(max-width: 1011px)" srcset="./assets/scenes/exchange-s-dark.svg"><img src="./assets/scenes/exchange-dark.svg" align="top" alt="A stock exchange you can run twice. One simulated market, recorded from the real code of chronicle-impact and chronicle-lob. Somebody sells 4,000 shares, the other traders start to sell too, and the price ends at 99.915 dollars. In the same market without the sale it ends at 100.01 dollars, 9.5 cents higher. In the middle of the sale the exchange crashes, and its log of orders brings back the same book."></picture></a><br>
@@ -289,7 +289,7 @@ Pull requests merged in <a href="https://github.com/warpdotdev/warp/pulls?q=is%3
 
 <p align="center">
 <a href="https://github.com/david-engelmann/simraft-kv"><picture><source media="(prefers-color-scheme: light) and (min-width: 1012px)" srcset="./assets/scenes/raft-light.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/scenes/raft-s-light.svg"><source media="(max-width: 1011px)" srcset="./assets/scenes/raft-s-dark.svg"><img src="./assets/scenes/raft-dark.svg" align="top" alt="simraft-kv. Every line is one message in a real run of the simulator, 1,330 of them between five servers. Server 5 is voted in as the leader. Server 1 is cut off from the network, and 12 ms after the network is back it has everything it missed. Then the leader crashes, nobody leads for 593 ms, and server 4 is voted in. At the end all five servers hold the same data. Started again with the same number, 242517, the run repeats all 1,330 messages exactly."></picture></a><br>
-<a href="https://github.com/david-engelmann/simraft-kv">simraft-&#8288;kv</a> keeps the data&nbsp;· <b><a href="https://david-engelmann.github.io/simraft-kv/playground/">Enter&nbsp;seed&nbsp;242517, 5&nbsp;nodes, and&nbsp;3,000&nbsp;ticks, and this exact run plays in your&nbsp;browser</a></b>
+<a href="https://github.com/david-engelmann/simraft-kv">simraft-&#8288;kv</a> is the database&nbsp;· <b><a href="https://david-engelmann.github.io/simraft-kv/playground/">Enter&nbsp;seed&nbsp;242517, 5&nbsp;nodes, and&nbsp;3,000&nbsp;ticks, and this exact run plays in your&nbsp;browser</a></b>
 </p>
 
 <p align="center">
@@ -303,7 +303,7 @@ Pull requests merged in <a href="https://github.com/warpdotdev/warp/pulls?q=is%3
 
 ### The lakehouse on your laptop
 
-**Build and test for Databricks with no cloud account.** All five tools were checked against the real Databricks, and [pipesql-rs](https://github.com/david-engelmann/pipesql-rs) gave the same answer on 122 of&nbsp;122&nbsp;queries.
+**Build and test for Databricks with no cloud account.** Four tools load, query, watch, and share tables on your laptop, and a fifth compares engines. All five were checked against the real Databricks, and [pipesql-rs](https://github.com/david-engelmann/pipesql-rs) gave the same answer on 122 of&nbsp;122&nbsp;queries.
 
 <p align="center">
 <a href="#user-content-list-lakehouse"><picture><source media="(prefers-color-scheme: light) and (min-width: 1012px)" srcset="./assets/scenes/lakehouse-light.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/scenes/lakehouse-s-light.svg"><source media="(max-width: 1011px)" srcset="./assets/scenes/lakehouse-s-dark.svg"><img src="./assets/scenes/lakehouse-dark.svg" align="top" alt="A data platform on one laptop. zerobus-local loads six example rows into one table, and pipesql-rs, lakewatch-local, and opensharing-rs each read that same table. The query counts 5 denials from one address and 1 from another. The five denials in five minutes raise one alert, and the real Databricks found the same five denials. A partner reads the table with a key file. icegauge ran 17 checks with 4 engines against the real Databricks. With the files on Cloudflare R2, 41 of the 68 results work, 3 fail, and 24 are not supported."></picture></a><br>
@@ -342,7 +342,7 @@ See the Databricks results for <a href="https://github.com/david-engelmann/zerob
 
 <a id="list-economy"></a>**An economy for AI agents**
 
-[`cambist`](https://github.com/david-engelmann/cambist) holds all eleven libraries, and [`scalepan`](https://github.com/david-engelmann/scalepan) tests each one against simple rules. The auction in [`vickrey`](https://github.com/david-engelmann/vickrey) beats them only when agents cut corners. Every library has a section called Did It Actually Work, and it starts with the&nbsp;verdict.
+[`cambist`](https://github.com/david-engelmann/cambist) holds all eleven libraries, and [`scalepan`](https://github.com/david-engelmann/scalepan) tests each one against simple rules. The auction in [`vickrey`](https://github.com/david-engelmann/vickrey) beats those rules only when agents cut corners. Every library has a section called Did It Actually Work, and it starts with the&nbsp;verdict.
 
 - [`cambist`](https://github.com/david-engelmann/cambist) The whole economy in one package, for Rust, Python, and the&nbsp;browser. <sub>[Live&nbsp;demo](https://david-engelmann.github.io/cambist/)&nbsp;·&nbsp;[crates.io](https://crates.io/crates/cambist)&nbsp;·&nbsp;[PyPI](https://pypi.org/project/cambist/)</sub>
 - [`kantor`](https://github.com/david-engelmann/kantor) Packs the most useful context into a token&nbsp;budget. <sub>[crates.io](https://crates.io/crates/kantor)&nbsp;·&nbsp;[PyPI](https://pypi.org/project/kantor/)</sub>
@@ -442,7 +442,7 @@ Bridges between agents and the rest of an engineer's stack. Debuggers over DAP/M
 - [`proofmark`](https://github.com/david-engelmann/proofmark) Searches for faster GPU code and proves that batch size never changes the&nbsp;answer. Linked to [`panegrid`](https://github.com/david-engelmann/panegrid) and&nbsp;[`chronicle-impact`](https://github.com/david-engelmann/chronicle-impact). <sub>[Live&nbsp;demo](https://david-engelmann.github.io/proofmark/)&nbsp;·&nbsp;[crates.io](https://crates.io/crates/proofmark)</sub>
 - [`chronicle-impact`](https://github.com/david-engelmann/chronicle-impact) Runs one simulated market with and without a large trade, so you see exactly what the trade did to the&nbsp;price. Linked to [`panegrid`](https://github.com/david-engelmann/panegrid), [`proofmark`](https://github.com/david-engelmann/proofmark), and&nbsp;[`chronicle-lob`](https://github.com/david-engelmann/chronicle-lob). <sub>[Live&nbsp;demo](https://david-engelmann.github.io/chronicle-impact/)&nbsp;·&nbsp;[PyPI](https://pypi.org/project/chronicle-impact/)</sub>
 - [`chronicle-lob`](https://github.com/david-engelmann/chronicle-lob) An exchange order book. Cut its log anywhere, and every whole order before the cut comes&nbsp;back. Linked to&nbsp;[`chronicle-impact`](https://github.com/david-engelmann/chronicle-impact). <sub>[Live&nbsp;demo](https://david-engelmann.github.io/chronicle-lob/playground/)&nbsp;·&nbsp;[crates.io](https://crates.io/crates/chronicle-lob-cli)&nbsp;·&nbsp;[PyPI](https://pypi.org/project/chronicle-lob/)</sub>
-- [`simraft-kv`](https://github.com/david-engelmann/simraft-kv) Keeps every confirmed write when servers crash. One number replays any&nbsp;failure. <sub>[Live&nbsp;demo](https://david-engelmann.github.io/simraft-kv/playground/)&nbsp;·&nbsp;[crates.io](https://crates.io/crates/simraft-kv)&nbsp;·&nbsp;[PyPI](https://pypi.org/project/simraft-kv/)</sub>
+- [`simraft-kv`](https://github.com/david-engelmann/simraft-kv) A database that keeps every confirmed write when servers crash. One number replays any&nbsp;failure. <sub>[Live&nbsp;demo](https://david-engelmann.github.io/simraft-kv/playground/)&nbsp;·&nbsp;[crates.io](https://crates.io/crates/simraft-kv)&nbsp;·&nbsp;[PyPI](https://pypi.org/project/simraft-kv/)</sub>
 - [`telorama`](https://github.com/david-engelmann/telorama) Turns traces and agent sessions into pictures of time, cost, and&nbsp;failures. <sub>[Live&nbsp;demo](https://david-engelmann.github.io/telorama/viewer/#sandbox)&nbsp;·&nbsp;[crates.io](https://crates.io/crates/telorama)</sub>
 - [`atproto`](https://github.com/david-engelmann/atproto) A typed OCaml client for every live call and record of Bluesky's&nbsp;protocol. <sub>[opam](https://opam.ocaml.org/packages/atproto/)</sub>
 - [`placekit`](https://github.com/david-engelmann/placekit) Google Places for Python. See the price tier before you&nbsp;call. <sub>[Live&nbsp;demo](https://david-engelmann.github.io/placekit/playground/)&nbsp;·&nbsp;[PyPI](https://pypi.org/project/placekit/)</sub>
